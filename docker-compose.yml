@@ -1,0 +1,10 @@
+services:
+  fallcarrier-api:
+    build: .
+    image: fallcarrier-api:1.0.0
+    container_name: fallcarrier-api
+    restart: unless-stopped
+    ports:
+      - "4319:4319"
+    environment:
+      - PORT=4319
