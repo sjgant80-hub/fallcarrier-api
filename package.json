@@ -1,28 +1,25 @@
 {
   "name": "@ai-native-solutions/fallcarrier-api",
   "version": "1.0.0",
-  "description": "FallCarrier API — HTTP wrapper (Express) around fallcarrier-sdk. Send mesh messages via REST.",
+  "description": "fallcarrier HTTP API · Express wrapper around @ai-native-solutions/fallcarrier-sdk",
   "type": "module",
   "main": "src/index.js",
-  "bin": {
-    "fallcarrier-api": "src/index.js"
-  },
+  "files": ["src", "README.md", "LICENSE", "Dockerfile", "docker-compose.yml"],
   "scripts": {
     "start": "node src/index.js"
   },
-  "files": ["src", "README.md", "LICENSE", "Dockerfile", "docker-compose.yml"],
-  "keywords": ["api", "express", "mesh", "webrtc", "lora", "meshtastic", "relay", "sovereign", "http"],
-  "author": "AI-Native Solutions <hello@ai-nativesolutions.com>",
+  "keywords": ["fallcarrier", "api", "http", "express", "ai-native-solutions"],
+  "author": "AI-Native Solutions",
   "license": "MIT",
   "repository": {
     "type": "git",
     "url": "https://github.com/sjgant80-hub/fallcarrier-api.git"
   },
-  "engines": {
-    "node": ">=18"
-  },
   "dependencies": {
-    "express": "^4.19.2",
+    "express": "^4.19.0",
     "@ai-native-solutions/fallcarrier-sdk": "^1.0.0"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }
